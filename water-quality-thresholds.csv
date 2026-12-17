@@ -5,13 +5,13 @@ chloride,total,mg/L,MUN,secondary mcl,maximum,250,annual average,example drinkin
 copper,total,ug/L,MUN,action level,maximum,1300,90th percentile,example drinking water standard
 dissolved oxygen,total,mg/L,COLD,aquatic life objective,minimum,7.0,instantaneous,example basin plan objective
 dissolved oxygen,total,mg/L,WARM,aquatic life objective,minimum,5.0,instantaneous,example basin plan objective
-e. coli,total,MPN/100 mL,REC-1,bacteria objective,maximum,320,statistical threshold value,example bacteria objective
+e. coli,total,cfu/100 mL,REC-1,bacteria objective,maximum,320,statistical threshold value,example bacteria objective
 fluoride,total,mg/L,MUN,primary mcl,maximum,2.0,annual average,example drinking water standard
-lead,total,ug/L,MUN,action level,maximum,15,90th percentile,example drinking water standard
+lead,total,ug/L,MUN,action level,maximum,10,90th percentile,example drinking water standard
 mercury,total,ug/L,MUN,primary mcl,maximum,2,annual average,example drinking water standard
 nitrate as n,total,mg/L,MUN,primary mcl,maximum,10,annual average,example drinking water standard
+pfoa,total,ng/L,MUN,primary mcl,maximum,4.0,annual average,example drinking water standard
 ph,total,pH units,WARM,aquatic life objective,minimum,6.5,instantaneous,example basin plan objective
 ph,total,pH units,WARM,aquatic life objective,maximum,8.5,instantaneous,example basin plan objective
 selenium,dissolved,ug/L,WARM,aquatic life criterion,maximum,5,4-day average,example aquatic life criterion
 total dissolved solids,total,mg/L,MUN,secondary mcl,maximum,500,annual average,example drinking water standard
-turbidity,total,NTU,MUN,secondary mcl,maximum,5,annual average,example drinking water standard
